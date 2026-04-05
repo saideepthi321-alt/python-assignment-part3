@@ -2,3 +2,5 @@
 [2026-04-03 14:45:21.424379] ERROR in lookup_product: HTTPError — 404 Not Found for product ID 999
 [2026-04-03 14:46:51.306616] ERROR in fetch_products: ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("HTTPSConnection(host='this-host-does-not-exist-xyz.com', port=443): Failed to resolve 'this-host-does-not-exist-xyz.com' ([Errno 11001] getaddrinfo failed)"))
 [2026-04-03 14:46:52.214587] ERROR in lookup_product: HTTPError — 404 Not Found for product ID 999
+[2026-04-05 13:16:59.693902] ERROR in fetch_products: ConnectionError - HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("HTTPSConnection(host='this-host-does-not-exist-xyz.com', port=443): Failed to resolve 'this-host-does-not-exist-xyz.com' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-05 13:17:00.712156] ERROR in lookup_product: HTTPError - 404 Not Found for product ID 999
